@@ -1,4 +1,4 @@
-`= MVP 1.0 =
+= MVP 1.0 =
 
 The MVP PFC (Minimal Viable Product) is a minimalist [[food_computer_2:getting_started|Personal Food Computer]] developed by OpenAg Community members on the [https://forum.openag.media.mit.edu/t/mvp-community-development/1892 OpenAg Forum], in response to a call placed by MIT Open Agriculture Initiative's Director Caleb Harper to build the "first truly community derived device" for OpenAg.
 
@@ -110,4 +110,4 @@ These builds are not the standard MVP, but alternative designs from the communit
 ==MVP and MarsFarm in the News==
 * [http://news.stlpublicradio.org/post/st-louis-startup-marsfarm-works-students-build-computers-grow-food#stream/0 St Louis Public Radio]
 
-= [[Shroom Farm | Shroom Farm]] =`
+= [[Shroom Farm | Shroom Farm]] =
